@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c8001a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MC Puvi — Event Anchor &amp; Host">
+  <meta property="og:description" content="500+ events hosted in Tamil, English and Malayalam.">
+  <meta property="og:image" content="https://mcpuvi.github.io/assets/signature.webp">
+  <meta property="og:url" content="https://mcpuvi.github.io/">
+  <meta name="description" content="Meet MC Puvi, an event anchor hosting corporate events, weddings and live shows in Tamil, English and Malayalam. Explore event photos and watch him on stage.">
+  <title>MC Puvi — Event Anchor &amp; Host</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="events.js" defer></script>
+  <script src="content.js" defer></script>
+  <script src="apply.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M12 4L20 12 12 20" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M4 3H10V21H4ZM14 3H20V21H14Z"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M4 4V10H10M4 10A8.5 8.5 0 1 1 5 17"/></symbol>
+    </svg>
+  <header>
+    <div class="wrap head-row">
+      <a href="#top" class="logo"><img src="assets/wordmark.svg" width="123" height="35" alt="MC Puvi home"></a>
+      <nav aria-label="Main" id="nav">
+        <a href="#about" data-edit="nav_about">About</a>
+        <a href="#events" data-edit="nav_events">Events</a>
+        <a href="#brands" data-edit="nav_brands">Brands</a>
+        <a href="#videos" data-edit="nav_videos">Videos</a>
+        <a href="#club" data-edit="nav_club">Thadaladi Club</a>
+        <a href="#contact" data-contact hidden data-edit="nav_book">Book me</a>
+      </nav>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="film">
+        <video id="intro-film" width="1280" height="720" muted playsinline preload="auto"
+          poster="assets/signature.webp" src="intro.mp4"
+          aria-label="Puviraj R. — 10-second stage intro" aria-describedby="film-description">
+          <a href="intro.mp4">Open Puviraj’s intro video</a>
+        </video>
+        <p id="film-description" class="sr-only" data-edit="film_description">Music builds as a microphone flies towards a lit runway. The crowd cheers and applauds. Puviraj walks into the spotlights and holds out the mic. The final title reads “Puviraj R. — Anchor, Influencer, AI &amp; Game Host”. There’s no spoken dialogue.</p>
+        <img class="signature" src="assets/signature.webp" alt="Puviraj R. — Anchor, Influencer, AI and Game Host">
+      </div>
+      <h1 id="name" class="sr">MC Puvi, event anchor and host</h1>
+      <div class="hero-bar">
+        <div class="wrap bar-row">
+          <p class="stat"><b data-count="500">500+</b> <span data-edit="events_label">events hosted</span></p>
+          <p class="stat languages" data-edit="languages">Tamil · English · Malayalam</p>
+          <div class="hero-actions">
+            <a class="button solid" href="#contact" data-contact hidden data-edit="cta_date">Check your date</a>
+            <a class="button" href="#events" data-edit="cta_events">See events</a>
+            <button class="button" id="playback" aria-controls="intro-film" hidden><svg aria-hidden="true"><use href="#play"/></svg><span>Play</span></button>
+            <button class="button" id="sound" aria-controls="intro-film" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9H7L12 5V19L7 15H3Z"/><path id="silent" d="M16 10L21 15M21 10L16 15"/><path id="audible" d="M16 9Q19 12 16 15M19 5Q26 12 19 19"/>
+              </svg>
+              <span>Sound on</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="tape" aria-hidden="true">
+      <div class="ribbon">
+        <div class="strip"><span>Corporate events</span><span>Weddings</span><span>Movie promotions</span><span>Award nights</span><span>Product launches</span><span>Celebrity events</span></div>
+      </div>
+    </div>
+    <section class="about light" id="about">
+      <div class="wrap duo">
+        <div class="print">
+          <img data-image="about" src="assets/audience.webp" alt="Puvi with the microphone among rows of red auditorium seats" width="940" height="853" loading="lazy">
+        </div>
+        <div class="story">
+          <p class="kicker" data-edit="about_kicker">About me</p>
+          <h2 data-edit="about_title">Hi, I’m Puvi<span>.</span></h2>
+          <p data-edit="about_p1">My favourite part of hosting is the energy I get back from a live audience. I’ve felt it at weddings and sangeeths, alumni reunions and award nights.</p>
+          <p data-edit="about_p2">I’ve also hosted product launches, awareness programmes and community celebrations. One of my 500+ events was the Azadi Ka Amrit Mahotsav Conference for the Department of Investment and Public Asset Management, Ministry of Finance, Government of India.</p>
+          <a class="inline-link" href="#videos"><span data-edit="about_link">See me on stage</span> <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="events wrap" id="events">
+      <p class="kicker" data-edit="events_kicker">Event gallery</p>
+      <h2 data-edit="events_title">On the mic<span>.</span></h2>
+      <div class="filters" role="group" aria-label="Filter events" hidden>
+        <button data-filter="all" aria-pressed="true" data-edit="filter_all">All events</button>
+        <button data-filter="work" aria-pressed="false" data-edit="filter_work">Corporate &amp; public</button>
+        <button data-filter="stage" aria-pressed="false" data-edit="filter_stage">Stage &amp; screen</button>
+        <button data-filter="party" aria-pressed="false" data-edit="filter_party">Celebrations</button>
+      </div>
+      <p class="total" id="count" role="status"></p>
+      <div class="gallery"></div>
+      <button class="show-more" hidden><span data-edit="show_more">Show all events</span> <span aria-hidden="true">+</span></button>
+    </section>
+    <section class="brands light" id="brands">
+      <div class="wrap">
+        <p class="kicker" data-edit="brands_kicker">Brands and organisations</p>
+        <h2 data-edit="brands_title">Who I’ve worked with<span>.</span></h2>
+        <div class="logos">
+          <img loading="lazy" src="assets/brands/tata.webp" alt="Tata">
+          <img loading="lazy" src="assets/brands/suzuki.webp" alt="Suzuki">
+          <img loading="lazy" src="assets/brands/bajaj.webp" alt="Bajaj">
+          <img loading="lazy" src="assets/brands/asian-paints.webp" alt="Asian Paints">
+          <img loading="lazy" src="assets/brands/mastercard.webp" alt="Mastercard">
+          <img loading="lazy" src="assets/brands/sbi.webp" alt="SBI">
+          <img loading="lazy" src="assets/brands/lic-hfl.webp" alt="LIC Housing Finance">
+          <img loading="lazy" src="assets/brands/dipam.webp" alt="Department of Investment and Public Asset Management">
+          <img loading="lazy" src="assets/brands/le-meridien.webp" alt="Le Méridien">
+          <img loading="lazy" src="assets/brands/park-elanza.webp" alt="Park Elanza">
+          <img loading="lazy" src="assets/brands/jenneys.webp" alt="Jenneys Residency">
+          <img loading="lazy" src="assets/brands/licious.webp" alt="Licious">
+          <img loading="lazy" src="assets/brands/bhima.webp" alt="Bhima Jewellers">
+          <img loading="lazy" src="assets/brands/lakshmi.webp" alt="Lakshmi Ceraamics">
+          <img loading="lazy" src="assets/brands/kavery.webp" alt="Kavery">
+          <img loading="lazy" src="assets/brands/3gbs-delta.webp" alt="3GB’s Delta">
+          <img loading="lazy" src="assets/brands/radio-city.webp" alt="Radio City 91.1 FM">
+          <img loading="lazy" src="assets/brands/radio-mirchi.webp" alt="Radio Mirchi 98.3 FM">
+          <img loading="lazy" src="assets/brands/pvr.webp" alt="PVR Cinemas">
+          <img loading="lazy" src="assets/brands/lyca.webp" alt="Lyca Productions">
+          <img loading="lazy" src="assets/brands/kovai-kings.webp" alt="Lyca Kovai Kings">
+          <img loading="lazy" src="assets/brands/moviebuff.webp" alt="Moviebuff">
+          <img loading="lazy" src="assets/brands/ps1.webp" alt="PS-1">
+          <img loading="lazy" src="assets/brands/josh.webp" alt="Josh Unlimited">
+          <img loading="lazy" src="assets/brands/sportasy.webp" alt="Sportasy">
+          <img loading="lazy" src="assets/brands/y-international.webp" alt="International organisation emblem">
+        </div>
+      </div>
+    </section>
+    <section class="videos wrap" id="videos">
+      <p class="kicker" data-edit="videos_kicker">Videos</p>
+      <h2 data-edit="videos_title">Watch me live<span>.</span></h2>
+      <div class="recordings">
+        <div class="feature">
+          <div class="print">
+            <img data-image="videos" src="assets/host.webp" alt="Puvi smiling as he speaks to seated guests" width="1440" height="961" loading="lazy">
+          </div>
+        </div>
+        <div class="recordings-list">
+          <h3 data-edit="youtube_heading">Events on YouTube</h3>
+          <p class="context" data-edit="youtube_context">PALMS 25th Anniversary Celebration and NextGen Rise Youth Conference at Abirami Mahal, Tuticorin</p>
+          <div class="links">
+            <a href="https://www.youtube.com/live/B_eQpW65bxo"><svg aria-hidden="true"><use href="#play"/></svg>Influencers event<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://www.youtube.com/live/sjRoZnGFgmM"><svg aria-hidden="true"><use href="#play"/></svg>Award function<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://youtu.be/fXGGjcOpJ2A?si=AFzmNDVlqdB0AuJ8"><svg aria-hidden="true"><use href="#play"/></svg>Marathon event<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://youtu.be/RoT4lX3Cud0?si=3msMlGQerAy7iM0R"><svg aria-hidden="true"><use href="#play"/></svg>More from Puvi<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+          <a class="drive" href="https://drive.google.com/drive/folders/1fZKX2C5nrN-MJnqq2Jo-kV2pv4NU3aun">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5H9L12 8H22V20H2Z"/></svg>
+            <span data-edit="drive_label">More videos on Google Drive</span> <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="reviews light" id="reviews" hidden aria-labelledby="reviews-title">
+      <div class="wrap">
+        <p class="kicker" data-edit="reviews_kicker">Client reviews</p>
+        <h2 id="reviews-title" data-edit="reviews_title">What clients say<span>.</span></h2>
+        <div class="links"></div>
+      </div>
+    </section>
+    <section id="club" aria-labelledby="club-title">
+      <div class="wrap club-inner">
+        <a href="https://www.instagram.com/thadaladi_club/" class="profile">
+          <img data-image="club" src="assets/club.webp" width="700" height="700" alt="Thadaladi Club on Instagram" loading="lazy">
+          <span aria-hidden="true"><svg><use href="#arrow"/></svg></span>
+        </a>
+        <div>
+          <p class="kicker" data-edit="club_kicker">Follow me</p>
+          <h2 id="club-title" data-edit="club_title">Thadaladi Club<span>.</span></h2>
+          <div class="socials">
+            <a href="https://www.instagram.com/thadaladi_club/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="18" cy="6" r=".5"/></svg>Instagram
+            </a>
+            <a href="https://youtube.com/@thadaladi_club">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 12Q0 5 3 4.5Q12 3.5 21 4.5Q24 5 24 12Q24 19 21 19.5Q12 20.5 3 19.5Q0 19 0 12M10 8V16L16 12Z"/></svg>YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="booking light" id="booking" aria-labelledby="booking-title">
+      <div class="wrap">
+        <p class="kicker" data-edit="booking_kicker">Booking process</p>
+        <h2 id="booking-title" data-edit="booking_title">How booking works<span>.</span></h2>
+        <ol class="steps">
+          <li><h3>Send your date</h3><p>Tell me the date, city and type of event through the form or WhatsApp.</p></li>
+          <li><h3>Check and quote</h3><p>I check that the date is free and send you a quote.</p></li>
+          <li><h3>Plan together</h3><p>We go through the running order, names and games.</p></li>
+          <li><h3>Event day</h3><p>I arrive and host your event.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="contact wrap" id="contact" data-contact hidden aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <p class="kicker" data-edit="contact_kicker">Bookings</p>
+        <h2 id="contact-title" data-edit="contact_title">Book your date<span>.</span></h2>
+        <p class="context" data-edit="contact_intro">Tell me about your event and I’ll get back to you.</p>
+        <div class="socials">
+          <a data-phone hidden>Call</a>
+          <a data-whatsapp hidden target="_blank" rel="noopener">WhatsApp</a>
+          <a data-email hidden>Email</a>
+        </div>
+      </div>
+      <form id="enquiry">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Event type<select name="type" required>
+          <option value="">Choose one</option><option>Corporate event</option><option>Wedding or sangeeth</option><option>Award night</option><option>Product launch</option><option>Birthday or family event</option><option>Other</option>
+        </select></label>
+        <label>Event date<input type="date" name="date" required></label>
+        <label>City<input name="city" autocomplete="address-level2" required></label>
+        <label class="full">Details<textarea name="details" rows="4"></textarea></label>
+        <button class="button solid" type="submit" data-edit="send_button">Send enquiry</button>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#top" class="logo"><img src="assets/wordmark.svg" alt="MC Puvi home" width="123" height="35"></a><a href="#top"><span data-edit="back_top">Back to top</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  <dialog id="album" aria-labelledby="album-title">
+    <button class="back" type="button">← Back</button>
+    <button class="close" aria-label="Close event">×</button>
+    <div class="wrap">
+      <header class="album-head"><small></small><h3 id="album-title"></h3><p></p><span></span></header>
+      <div class="photos"></div>
+    </div>
+  </dialog>
+  <dialog id="story" aria-labelledby="story-title">
+    <button class="back" type="button">← Back</button>
+    <button class="close" aria-label="Close" autofocus>×</button>
+    <div class="slides">
+      <img class="slide" alt=""><img class="slide" alt="">
+      <button class="prev" aria-label="Previous photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="next" aria-label="Next photo"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="story-panel">
+      <div class="story-text"><small></small><h3 id="story-title"></h3><p></p></div>
+      <div class="story-controls"><span class="position"></span><button class="auto">Pause</button></div>
+      <div class="thumbs"></div>
+    </div>
+  </dialog>
+</body>
+</html>
