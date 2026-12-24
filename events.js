@@ -27,7 +27,30 @@ window.EVENTS = [
       "19.webp",
       "20.webp",
       "21.webp"
-    ]
+    ],
+    "captions": {
+      "01.webp": "Hosting the NextGen Rise youth conference live.",
+      "02.webp": "Two hosts, one big screen and a hall full of energy.",
+      "03.webp": "Opening the 25th anniversary celebration.",
+      "04.webp": "The NextGen Rise stage at Abirami Mahal, Tuticorin.",
+      "05.webp": "Welcoming the crowd from the stage.",
+      "06.webp": "Mic in one hand, run of show in the other.",
+      "07.webp": "The anniversary stage, lit and ready.",
+      "08.webp": "Co-hosting the PALMS 25-year celebration.",
+      "09.webp": "Introducing the social media luminaries.",
+      "10.webp": "Taking the mic right into the audience.",
+      "11.webp": "Hands up! The whole hall joins in.",
+      "12.webp": "Sharing the stage with a guest speaker.",
+      "13.webp": "A quick moment with my co-host between segments.",
+      "14.webp": "Waiting in the wings, ready to go on.",
+      "15.webp": "Co-hosting the youth conference.",
+      "16.webp": "Chatting with the audience, row by row.",
+      "17.webp": "Walking the hall to keep everyone involved.",
+      "18.webp": "Trading lines with my co-host.",
+      "19.webp": "Mic in hand, eyes on the crowd.",
+      "20.webp": "Watching the stage between segments.",
+      "21.webp": "One raised hand and the crowd is in."
+    }
   },
   {
     "id": "aaran-birthday",
@@ -46,7 +69,19 @@ window.EVENTS = [
       "08.webp",
       "09.webp",
       "10.webp"
-    ]
+    ],
+    "captions": {
+      "01.webp": "A race-car theme, and a host to match.",
+      "02.webp": "Games with the little guests.",
+      "03.webp": "Wishes for the birthday boy.",
+      "04.webp": "Family moments with Aaran.",
+      "05.webp": "The whole hall watching the first game.",
+      "06.webp": "The balloon game gets going.",
+      "07.webp": "Family photo time on stage.",
+      "08.webp": "Guests join in the fun.",
+      "09.webp": "Kids take the mic.",
+      "10.webp": "Everyone gets a turn on stage."
+    }
   },
   {
     "id": "kalaisangamam",
@@ -111,7 +146,17 @@ window.EVENTS = [
       "06.webp",
       "07.webp",
       "08.webp"
-    ]
+    ],
+    "captions": {
+      "01.webp": "Opening the musical battle for kids.",
+      "02.webp": "On stage with the organisers and guests.",
+      "03.webp": "A quick selfie with the team before the show.",
+      "04.webp": "The judges' table and a hall full of families.",
+      "05.webp": "Parents and little singers waiting for their turn.",
+      "06.webp": "Mic in hand, ready for the next round.",
+      "07.webp": "Keeping the audience in the game.",
+      "08.webp": "A happy crowd, front to back."
+    }
   },
   {
     "id": "birthday",
@@ -146,7 +191,8 @@ window.EVENTS = [
       "09.webp": "The women line up for their round of games.",
       "10.webp": "Couples take on the next game.",
       "11.webp": "Little guests beside the blue and white balloon décor.",
-      "12.webp": "Hosting Aadhav’s first birthday."
+      "12.webp": "Hosting Aadhav’s first birthday.",
+      "khritara.webp": "Khritara turns one: a butterfly-themed birthday and a very happy host."
     }
   },
   {
@@ -219,7 +265,11 @@ window.EVENTS = [
     "photos": [
       "01.webp",
       "02.webp"
-    ]
+    ],
+    "captions": {
+      "01.webp": "Ready to challenge your own limits.",
+      "02.webp": "Welcome to the Game Changers meet."
+    }
   },
   {
     "id": "ps1-promotion",

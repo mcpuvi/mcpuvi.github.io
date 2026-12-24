@@ -138,7 +138,8 @@ const make = (tag, text, className) => {
 // One card per event; the card opens every photo of that event, each with its story.
 const albumView = document.querySelector('#album');
 const more = document.querySelector('.show-more');
-const captionOf = (e, name) => (e.captions && e.captions[name]) || e.story;
+// A photo only shows its own caption; the event story is never repeated under every photo.
+const captionOf = (e, name) => (e.captions && e.captions[name]) || '';
 const cards = events.map(e => {
   const card = make('button', '', 'card');
   card.type = 'button';
@@ -197,7 +198,8 @@ function openAlbum(e, ev) {
     img.loading = 'lazy'; img.alt = e.title + ', photo ' + (i + 1);
     img.addEventListener('load', () => img.classList.add('loaded'));
     img.src = source(e, name);
-    button.append(img, make('span', captionOf(e, name)));
+    button.append(img);
+    if (captionOf(e, name)) button.append(make('span', captionOf(e, name)));
     button.addEventListener('click', ev => openStory(e, i, ev));
     return button;
   }));
@@ -260,7 +262,9 @@ function show(index) {
   img.alt = album.title + ', photo ' + (current + 1);
   slides.forEach((s, i) => s.classList.toggle('on', i === front));
   slides[1 - front].alt = '';
-  viewer.querySelector('.story-text p').textContent = captionOf(album, album.photos[current]);
+  const line = viewer.querySelector('.story-text p');
+  line.textContent = captionOf(album, album.photos[current]);
+  line.hidden = !line.textContent;
   viewer.querySelector('.position').textContent = (current + 1) + ' / ' + album.photos.length;
   [...thumbs.children].forEach((t, i) => t.setAttribute('aria-current', String(i === current)));
   const t = thumbs.children[current];
