@@ -177,6 +177,17 @@ function celebrate(e) {
   albumView.prepend(fx);
   setTimeout(() => fx.remove(), 5000);
 }
+// Browser history: each open view adds one entry; closing a view removes exactly the entries above its level.
+let depth = 0;
+let undo = 0, undoTimer = 0;
+function settle(target) {
+  if (depth <= target) return;
+  undo += depth - target;
+  depth = target;
+  // One combined jump back, so two quick closes never cancel each other.
+  clearTimeout(undoTimer);
+  undoTimer = setTimeout(() => { const n = undo; undo = 0; history.go(-n); }, 60);
+}
 // Mask reveal: the new view opens as a circle growing from the tap point.
 function reveal(dialog, ev) {
   if (calm.matches || !dialog.animate) return;
@@ -204,7 +215,7 @@ function openAlbum(e, ev) {
     return button;
   }));
   rest();
-  history.pushState({ view: 1 }, '');
+  history.pushState({ view: ++depth }, '');
   albumView.showModal();
   reveal(albumView, ev);
   celebrate(e);
@@ -213,7 +224,7 @@ function openAlbum(e, ev) {
 albumView.querySelector('.close').addEventListener('click', () => albumView.close());
 albumView.querySelector('.back').addEventListener('click', () => albumView.close());
 albumView.addEventListener('close', () => {
-  if (history.state && history.state.view === 1) history.back();
+  settle(0);
   if (wanted) tryPlay();
 });
 let group = 'all';
@@ -289,7 +300,7 @@ function openStory(e, start = 0, ev) {
   viewer.querySelectorAll('.prev, .next, .auto, .thumbs').forEach(el => el.hidden = single);
   playing = !calm.matches;
   rest();
-  history.pushState({ view: 2 }, '');
+  history.pushState({ view: ++depth }, '');
   viewer.showModal();
   reveal(viewer, ev);
   show(start);
@@ -301,13 +312,14 @@ viewer.querySelector('.prev').addEventListener('click', () => show(current - 1))
 viewer.querySelector('.next').addEventListener('click', () => show(current + 1));
 viewer.addEventListener('close', () => {
   clearTimeout(timer);
-  if (history.state && history.state.view === 2) history.back();
+  settle(1);
   if (wanted && !albumView.open) tryPlay();
 });
 // The browser's Back button steps out one layer (photo -> event -> page) instead of leaving the site.
 if (history.state && history.state.view) history.replaceState(null, '');
 addEventListener('popstate', () => {
   const level = (history.state && history.state.view) || 0;
+  depth = level;
   if (viewer.open && level < 2) viewer.close();
   if (albumView.open && level < 1) albumView.close();
 });
