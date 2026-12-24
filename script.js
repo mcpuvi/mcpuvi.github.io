@@ -164,7 +164,7 @@ function celebrate(e) {
   const mood = /birthday|kids/.test(e.id) ? 'balloons' : e.category === 'party' ? 'confetti' : e.category === 'stage' ? 'spotlight' : 'shine';
   const fx = make('div', '', 'fx ' + mood);
   fx.setAttribute('aria-hidden', 'true');
-  const pieces = mood === 'spotlight' || mood === 'shine' ? 2 : 26;
+  const pieces = mood === 'spotlight' || mood === 'shine' ? 2 : innerWidth < 700 ? 12 : 20;
   for (let i = 0; i < pieces; i++) {
     const p = make('i');
     p.style.setProperty('--x', Math.round(Math.random() * 100) + '%');
@@ -175,7 +175,7 @@ function celebrate(e) {
     fx.append(p);
   }
   albumView.prepend(fx);
-  setTimeout(() => fx.remove(), 6500);
+  setTimeout(() => fx.remove(), 5000);
 }
 // Mask reveal: the new view opens as a circle growing from the tap point.
 function reveal(dialog, ev) {
