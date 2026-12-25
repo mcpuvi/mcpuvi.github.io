@@ -81,3 +81,7 @@ dialog .prev, dialog .next, dialog .close, dialog .back { background:var(--red);
   .quote-card:hover { transform:translateY(-6px); box-shadow:0 0 0 1px var(--red), 0 24px 50px rgb(229 36 59 / .25) }
   .tape .ribbon { animation-duration:38s }
 }
+
+/* Stagger only the fade-in; hover movement must never wait (property order: opacity, translate, transform[, box-shadow]) */
+.card.reveal, .links a.reveal { transition-delay: calc(var(--i, 0) * 70ms), calc(var(--i, 0) * 70ms), 0s }
+.logos img.reveal { transition-delay: calc(var(--i, 0) * 70ms), calc(var(--i, 0) * 70ms), 0s, 0s }
