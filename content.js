@@ -59,6 +59,14 @@ window.CONTENT = {
   ],
   "brands": [
     {
+      "src": "assets/brands/lic-hfl.webp",
+      "name": "LIC Housing Finance"
+    },
+    {
+      "src": "assets/brands/lakshmi.webp",
+      "name": "Lakshmi Ceraamics"
+    },
+    {
       "src": "assets/brands/tata.webp",
       "name": "Tata"
     },
@@ -83,10 +91,6 @@ window.CONTENT = {
       "name": "SBI"
     },
     {
-      "src": "assets/brands/lic-hfl.webp",
-      "name": "LIC Housing Finance"
-    },
-    {
       "src": "assets/brands/dipam.webp",
       "name": "Department of Investment and Public Asset Management"
     },
@@ -109,10 +113,6 @@ window.CONTENT = {
     {
       "src": "assets/brands/bhima.webp",
       "name": "Bhima Jewellers"
-    },
-    {
-      "src": "assets/brands/lakshmi.webp",
-      "name": "Lakshmi Ceraamics"
     },
     {
       "src": "assets/brands/kavery.webp",
@@ -186,7 +186,20 @@ window.CONTENT = {
     "instagram": "https://www.instagram.com/thadaladi_club/",
     "youtube": "https://youtube.com/@thadaladi_club"
   },
-  "reviews": [],
+  "reviews": [
+    {
+      "name": "Sakthi",
+      "event": "Birthday event",
+      "quote": "The event was absolutely wonderful! We had a great experience, and your efforts made the celebration even more special. Truly appreciate your work!",
+      "link": ""
+    },
+    {
+      "name": "Sangarabharanam Music Academy",
+      "event": "",
+      "quote": "Excellent work! Everything was handled beautifully. We genuinely appreciate your dedication and the effort you put into making the event a success.",
+      "link": ""
+    }
+  ],
   "steps": [
     {
       "title": "Send your date",

@@ -1,0 +1,83 @@
+@font-face { font-family:'Archivo'; font-style:italic; font-weight:700 900; font-display:swap; src:url('fonts/archivo-italic.woff2') format('woff2'); unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }
+@font-face { font-family:'Archivo'; font-style:normal; font-weight:700 900; font-display:swap; src:url('fonts/archivo-normal.woff2') format('woff2'); unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }
+@font-face { font-family:'Commissioner'; font-style:normal; font-weight:400 800; font-display:swap; src:url('fonts/commissioner-normal.woff2') format('woff2'); unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }
+
+/* MC Puvi: midnight stage + spotlight red (dark theme, loaded after style.css) */
+:root { --midnight:#0D0A12; --surface:#1A1520; --elevated:#241D2D; --line:#2E2638; --ivory:#F5F1EA; --muted:#A59FAA; --red:#E5243B; --red-text:#FF4D63; --deep:#BF0028; --soft:#1A1520; --white:#fff; --text:#F5F1EA }
+html { background:var(--midnight); color-scheme:dark }
+body { background:var(--midnight); color:var(--ivory); font-family:'Commissioner','Noto Sans Tamil','Nirmala UI','Latha','Helvetica Neue',Arial,sans-serif }
+body::before { content:''; position:fixed; inset:0; z-index:0; pointer-events:none; background-image:repeating-radial-gradient(circle at 17% 32%, rgb(245 241 234 / .03) 0, rgb(245 241 234 / .03) 1px, transparent 1px, transparent 4px) }
+::selection { background:var(--red); color:#fff }
+h1,h2,h3 { font-family:'Archivo','Arial Black','Helvetica Neue',sans-serif }
+h2 { font:italic 900 clamp(40px,5vw,88px)/.98 'Archivo','Arial Black',sans-serif; letter-spacing:-.04em; word-spacing:.16em; color:var(--ivory) }
+.kicker, .album-head small, .album-head span, .story-text small, .drive, .links svg:first-child { color:var(--red-text) }
+.kicker { font-family:'Commissioner',sans-serif }
+/* Header: dark glass with a red edge */
+body > header { background:rgb(13 10 18 / .82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line); box-shadow:0 1px 0 rgb(229 36 59 / .55), 0 10px 30px rgb(0 0 0 / .4) }
+nav a { color:var(--ivory); background-image:linear-gradient(var(--red),var(--red)) }
+/* Hero */
+.hero { background:var(--midnight); color:var(--ivory) }
+.hero-bar { background:radial-gradient(ellipse 60% 140% at 80% 0%, rgb(229 36 59 / .28), transparent 65%), var(--midnight); border-top:2px solid var(--red) }
+.stat b { font-family:'Archivo','Arial Black',sans-serif; font-weight:900; color:var(--red) }
+.button { border-color:rgb(245 241 234 / .55); color:var(--ivory) }
+.button.solid { background:var(--red); border-color:var(--red); color:#fff; box-shadow:0 8px 26px rgb(229 36 59 / .35) }
+.button:hover { background:var(--ivory); color:var(--midnight); border-color:var(--ivory) }
+.button.solid:hover { background:#fff; color:var(--red); border-color:#fff }
+/* Ticker */
+.tape { background:var(--surface); color:var(--ivory); border-block:1px solid var(--line) }
+.strip { font-family:'Archivo','Arial Black',sans-serif; font-weight:900; word-spacing:.1em }
+.strip span:after { background:var(--red) }
+/* Sections */
+.brands, .videos { background:var(--surface) }
+.reviews { background:var(--midnight) }
+.about .print, .print { box-shadow:0 0 0 1px var(--line), 0 26px 60px rgb(0 0 0 / .55), 0 0 90px rgb(229 36 59 / .16) }
+.about .print { position:relative }
+.story > p:not(.kicker), .context { color:#D9D3DA }
+.inline-link { border-color:var(--red); color:var(--ivory) }
+.inline-link:hover, .card:hover, .links a:hover, .drive:hover { color:var(--red-text) }
+.total, .words small { color:var(--muted) }
+.filters button, .auto { border-color:var(--line); color:var(--ivory); background:var(--surface) }
+.filters button:hover, .filters button[aria-pressed=true] { background:var(--red); border-color:var(--red); color:#fff }
+.frame { background:var(--surface); box-shadow:0 0 0 1px var(--line) }
+.show-more { border-color:var(--red); color:var(--ivory) }
+.show-more:hover { background:var(--red); color:#fff }
+.logos img { background:#fff; box-shadow:0 0 0 1px var(--line), 0 10px 24px rgb(0 0 0 / .35) }
+.links a { border-top-color:var(--line) }
+.steps li { background:var(--surface); border-top-color:var(--red); box-shadow:0 0 0 1px var(--line), 0 14px 30px rgb(0 0 0 / .35) }
+.steps li::before { font-family:'Archivo',sans-serif; font-weight:900 }
+/* Club stays a red moment on the dark page */
+#club { background:radial-gradient(ellipse 70% 120% at 20% 0%, #ff4b5f55, transparent 60%), linear-gradient(135deg,#E5243B,#BF0028); color:#fff }
+.socials a { background:var(--surface); color:var(--ivory); border-color:var(--line) }
+#club .socials a { background:#fff; color:var(--deep); border-color:#fff }
+.contact .socials a:hover { background:var(--red); border-color:var(--red); color:#fff }
+/* Booking form */
+input,select,textarea { background:var(--surface); color:var(--ivory); border-color:var(--line) }
+input::placeholder, textarea::placeholder { color:var(--muted) }
+input:focus, select:focus, textarea:focus { outline-color:var(--red); border-color:var(--red) }
+#enquiry .button { background:var(--red); border-color:var(--red); color:#fff }
+footer { background:#07050A; border-top:1px solid var(--line) }
+/* Viewers */
+dialog { background:var(--midnight); color:var(--ivory) }
+.slides { background:#000 }
+.album-head p { color:#D9D3DA }
+.photo span { color:#D9D3DA }
+dialog .prev, dialog .next, dialog .close, dialog .back { background:var(--red); border-color:rgb(245 241 234 / .85); color:#fff }
+.thumbs button[aria-current=true] { border-color:var(--red) }
+@media(max-width:860px) { nav { background:rgb(13 10 18 / .97); backdrop-filter:blur(14px) } nav a { border-top-color:var(--line) } .menu span { background:var(--ivory) } }
+/* Reviews: written in the clients' own words */
+.quotes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:clamp(14px,1.8vw,28px); margin-bottom:2rem }
+.quote-card { position:relative; margin:0; padding:34px 30px 28px; border-radius:16px; background:linear-gradient(160deg,var(--elevated),var(--surface)); box-shadow:0 0 0 1px var(--line), 0 18px 40px rgb(0 0 0 / .4) }
+.quote-card::before { content:'“'; position:absolute; top:6px; left:22px; font:900 5rem/1 'Archivo',serif; color:var(--red); opacity:.9 }
+.quote-card blockquote { margin:18px 0 22px; font-size:clamp(20px,1.7vw,28px); line-height:1.4; font-weight:600 }
+.quote-card figcaption { display:grid; gap:2px }
+.quote-card b { font-size:1.05rem }
+.quote-card small { color:var(--muted); font-size:.92rem; letter-spacing:.04em }
+.quote-card a { margin-top:10px; color:var(--red-text); font-weight:700 }
+@media (prefers-reduced-motion:no-preference) {
+  .hero-bar::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(circle at 80% 0%, rgb(229 36 59 / .2), transparent 55%); animation:glow 7s ease-in-out infinite alternate }
+  .hero-bar { position:relative; z-index:0; overflow:hidden }
+  @keyframes glow { from { opacity:.35 } to { opacity:1 } }
+  .quote-card { transition:transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s }
+  .quote-card:hover { transform:translateY(-6px); box-shadow:0 0 0 1px var(--red), 0 24px 50px rgb(229 36 59 / .25) }
+  .tape .ribbon { animation-duration:38s }
+}

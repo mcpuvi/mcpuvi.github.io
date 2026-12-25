@@ -312,15 +312,17 @@ viewer.querySelector('.prev').addEventListener('click', () => show(current - 1))
 viewer.querySelector('.next').addEventListener('click', () => show(current + 1));
 viewer.addEventListener('close', () => {
   clearTimeout(timer);
-  settle(1);
+  settle(albumView.open ? 1 : 0);   // a photo viewer opened on its own (editor sections) has no event page under it
   if (wanted && !albumView.open) tryPlay();
 });
 // The browser's Back button steps out one layer (photo -> event -> page) instead of leaving the site.
 if (history.state && history.state.view) history.replaceState(null, '');
 addEventListener('popstate', () => {
   const level = (history.state && history.state.view) || 0;
+  const open = (albumView.open ? 1 : 0) + (viewer.open ? 1 : 0);
+  if (level > open) { history.replaceState(null, ''); depth = 0; return; }   // a stale entry reached with Forward
   depth = level;
-  if (viewer.open && level < 2) viewer.close();
+  if (viewer.open && level < (albumView.open ? 2 : 1)) viewer.close();
   if (albumView.open && level < 1) albumView.close();
 });
 viewer.addEventListener('keydown', event => {

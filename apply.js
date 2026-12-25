@@ -41,8 +41,17 @@
     return img;
   }));
   if (c.videos) $('.recordings-list .links').replaceChildren(...c.videos.filter(v => safe(v.link)).map(v => videoLink(v.link, v.title || 'Video')));
-  const reviews = (c.reviews || []).filter(r => safe(r.link));
-  $('#reviews .links').replaceChildren(...reviews.map(r => videoLink(r.link, [r.name, r.event].filter(Boolean).join(', ') || 'Client review')));
+  const reviews = (c.reviews || []).filter(r => r.quote || safe(r.link));
+  const written = reviews.filter(r => r.quote);
+  $('#reviews .quotes').replaceChildren(...written.map(r => {
+    const card = el('figure', '', 'quote-card');
+    const who = el('figcaption');
+    who.append(el('b', r.name || 'Client'), el('small', r.event || ''));
+    card.append(el('blockquote', r.quote), who);
+    if (safe(r.link)) card.append(videoLink(r.link, 'Watch the video'));
+    return card;
+  }));
+  $('#reviews .links').replaceChildren(...reviews.filter(r => !r.quote && safe(r.link)).map(r => videoLink(r.link, [r.name, r.event].filter(Boolean).join(', ') || 'Client review')));
   $('#reviews').hidden = !reviews.length;
   const links = c.links || {};
   if (safe(links.drive)) $('.drive').href = links.drive;
