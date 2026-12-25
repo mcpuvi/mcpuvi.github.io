@@ -26,7 +26,7 @@ window.CONTENT = {
     "brands_title": "Who I’ve worked with",
     "videos_kicker": "Videos",
     "videos_title": "Watch me live",
-    "film_description": "Golden stage lights and a cheering, applauding crowd. Puviraj, in a white jacket with a microphone, walks the stage, waves to the audience and opens his arms wide. The final title reads “Puviraj R. — Host, Content Creator, Digital Personality”.",
+    "film_description": "Golden stage lights and a cheering, applauding crowd. Puviraj, in a white jacket with a microphone, walks the stage, waves to the audience and opens his arms wide. The video ends on a close-up of him smiling and holding out the microphone, with the title “Puviraj R. — Host, Content Creator, Digital Personality”.",
     "youtube_heading": "Events on YouTube",
     "youtube_context": "PALMS 25th Anniversary Celebration and NextGen Rise Youth Conference at Abirami Mahal, Tuticorin",
     "drive_label": "More videos on Google Drive",
