@@ -26,7 +26,7 @@ window.CONTENT = {
     "brands_title": "Who I’ve worked with",
     "videos_kicker": "Videos",
     "videos_title": "Watch me live",
-    "film_description": "Music builds as a microphone flies towards a lit runway. The crowd cheers and applauds. Puviraj walks into the spotlights and holds out the mic. The final title reads “Puviraj R. — Anchor, Influencer, AI & Game Host”. There’s no spoken dialogue.",
+    "film_description": "Golden stage lights and a cheering, applauding crowd. Puviraj, in a white jacket with a microphone, walks the stage, waves to the audience and opens his arms wide. The final title reads “Puviraj R. — Host, Content Creator, Digital Personality”.",
     "youtube_heading": "Events on YouTube",
     "youtube_context": "PALMS 25th Anniversary Celebration and NextGen Rise Youth Conference at Abirami Mahal, Tuticorin",
     "drive_label": "More videos on Google Drive",

@@ -96,9 +96,7 @@ if (wanted) tryPlay();
 if (window.VTTCue && film.addTextTrack) {
   const captions = film.addTextTrack('captions', 'English', 'en');
   captions.mode = 'hidden';
-  captions.addCue(new VTTCue(0, 2.4, '[Music builds with a swoosh]'));
-  captions.addCue(new VTTCue(2.4, 7.8, '[Crowd cheering and applauding over music]'));
-  captions.addCue(new VTTCue(7.8, 10, '[Music swells and fades]'));
+  captions.addCue(new VTTCue(0, 10, '[Music playing over a cheering crowd]'));
 }
 
 // Booking
